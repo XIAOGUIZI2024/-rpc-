@@ -1,0 +1,4 @@
+jdk=com.dadaGui.rpc.serializer.impl.JdkSerializer
+hessian=com.dadaGui.rpc.serializer.impl.HessianSerializer
+json=com.dadaGui.rpc.serializer.impl.JsonSerializer
+kryo=com.dadaGui.rpc.serializer.impl.KryoSerializer

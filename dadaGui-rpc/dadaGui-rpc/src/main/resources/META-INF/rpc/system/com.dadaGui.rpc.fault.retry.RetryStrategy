@@ -1,0 +1,2 @@
+no=com.dadaGui.rpc.fault.retry.impl.NoRetryStrategy
+fixedInterval=com.dadaGui.rpc.fault.retry.impl.FixedIntervalRetryStrategy

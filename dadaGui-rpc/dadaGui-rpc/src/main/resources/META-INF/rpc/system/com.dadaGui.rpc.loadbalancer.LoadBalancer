@@ -1,0 +1,3 @@
+roundRobin=com.dadaGui.rpc.loadbalancer.impl.RoundRobinLoadBalancer
+random=com.dadaGui.rpc.loadbalancer.impl.RandomLoadBalancer
+consistentHash=com.dadaGui.rpc.loadbalancer.impl.ConsistentHashLoadBalancer

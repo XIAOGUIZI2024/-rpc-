@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="dadaGui-rpc-spring-boot-starter" />
+        <module name="example-springboot-provider" />
+        <module name="example-springboot-consumer" />
+        <module name="example-provider" />
+        <module name="example-common" />
+        <module name="dadaGui-rpc" />
+        <module name="example-consumer" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="exanple-rpc-spring-boot-starter" target="1.8" />
+      <module name="yu-rpc-core" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+</project>

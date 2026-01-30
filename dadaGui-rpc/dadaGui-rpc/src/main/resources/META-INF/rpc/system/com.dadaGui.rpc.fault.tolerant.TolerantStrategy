@@ -1,0 +1,4 @@
+failBack=com.dadaGui.rpc.fault.tolerant.impl.FailBackTolerantStrategy
+failFast=com.dadaGui.rpc.fault.tolerant.impl.FailFastTolerantStrategy
+failOver=com.dadaGui.rpc.fault.tolerant.impl.FailOverTolerantStrategy
+failSafe=com.dadaGui.rpc.fault.tolerant.impl.FailSafeTolerantStrategy
